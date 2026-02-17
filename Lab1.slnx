@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Creator/Creator.vcxproj" Id="1829a36f-5de3-4e96-aecd-06a8a74413b7" />
+  <Project Path="Main/Main.vcxproj" Id="d36b0fba-e165-49f8-8372-ff00c7f18667" />
+  <Project Path="Reporter/Reporter.vcxproj" Id="c7913b02-3f34-4577-8eb5-d3ebffe28107" />
+</Solution>
